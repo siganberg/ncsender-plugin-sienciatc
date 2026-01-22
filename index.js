@@ -757,7 +757,7 @@ export async function onLoad(ctx) {
                 body: JSON.stringify(newSettings)
               });
               if (response.ok) {
-                window.ncSender?.closeDialog?.();
+                window.postMessage({ type: 'close-plugin-dialog' }, '*');
               }
             } catch (error) {
               console.error('[SienciATC] Failed to save settings:', error);
@@ -784,7 +784,7 @@ export async function onLoad(ctx) {
           });
 
           btnClose.addEventListener('click', () => {
-            window.ncSender?.closeDialog?.();
+            window.postMessage({ type: 'close-plugin-dialog' }, '*');
           });
 
           document.getElementById('satc-max-tools')?.addEventListener('change', generateToolCards);
