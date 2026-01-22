@@ -422,22 +422,10 @@ export async function onLoad(ctx) {
             <div class="satc-slide active" data-slide="0">
               <div class="satc-slide-header">
                 <h2 class="satc-slide-title">Welcome to Sienci ATC Setup</h2>
-                <p class="satc-slide-subtitle">Let's configure your pneumatic automatic tool changer in a few simple steps.</p>
+                <p class="satc-slide-subtitle">Configure your automatic tool changer for uninterrupted, continuous operation.</p>
               </div>
 
               <div class="satc-welcome-features">
-                <div class="satc-feature">
-                  <div class="satc-feature-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <circle cx="12" cy="12" r="3"/>
-                      <path d="M12 1v6m0 6v10M1 12h6m6 0h10"/>
-                    </svg>
-                  </div>
-                  <div class="satc-feature-text">
-                    <h4>Pneumatic Control</h4>
-                    <p>Simple air-powered tool clamping and release</p>
-                  </div>
-                </div>
                 <div class="satc-feature">
                   <div class="satc-feature-icon">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -445,8 +433,20 @@ export async function onLoad(ctx) {
                     </svg>
                   </div>
                   <div class="satc-feature-text">
-                    <h4>Tool Positions</h4>
-                    <p>Configure up to 6 tool holder positions</p>
+                    <h4>Flexible Tool Capacity</h4>
+                    <p>Support for 6 or 12-tool rack configurations</p>
+                  </div>
+                </div>
+                <div class="satc-feature">
+                  <div class="satc-feature-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"/>
+                      <path d="M12 6v6l4 2"/>
+                    </svg>
+                  </div>
+                  <div class="satc-feature-text">
+                    <h4>Continuous Operation</h4>
+                    <p>Eliminates repetitive manual tool swapping</p>
                   </div>
                 </div>
                 <div class="satc-feature">
@@ -457,19 +457,20 @@ export async function onLoad(ctx) {
                     </svg>
                   </div>
                   <div class="satc-feature-text">
-                    <h4>Tool Length Probe</h4>
-                    <p>Automatic tool length measurement</p>
+                    <h4>Tool Offset Memory</h4>
+                    <p>Save and recall your tool length offsets</p>
                   </div>
                 </div>
                 <div class="satc-feature">
                   <div class="satc-feature-icon">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                      <rect x="3" y="3" width="18" height="18" rx="2"/>
+                      <path d="M3 9h18M9 21V9"/>
                     </svg>
                   </div>
                   <div class="satc-feature-text">
-                    <h4>Fast Changes</h4>
-                    <p>Quick tool swaps without spindle rotation</p>
+                    <h4>Visual Tool Mapping</h4>
+                    <p>Intuitive interface for tool management</p>
                   </div>
                 </div>
               </div>
