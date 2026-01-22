@@ -752,12 +752,14 @@ export async function onLoad(ctx) {
             const newSettings = collectSettings();
             try {
               const response = await fetch('/api/plugins/${PLUGIN_ID}/settings', {
-                method: 'POST',
+                method: 'PUT',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(newSettings)
               });
               if (response.ok) {
                 window.postMessage({ type: 'close-plugin-dialog' }, '*');
+              } else {
+                console.error('[SienciATC] Failed to save settings:', response.status);
               }
             } catch (error) {
               console.error('[SienciATC] Failed to save settings:', error);
