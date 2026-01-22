@@ -464,13 +464,13 @@ export async function onLoad(ctx) {
                 <div class="satc-feature">
                   <div class="satc-feature-icon">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <rect x="3" y="3" width="18" height="18" rx="2"/>
-                      <path d="M3 9h18M9 21V9"/>
+                      <circle cx="12" cy="12" r="3"/>
+                      <path d="M12 1v6m0 6v10M1 12h6m6 0h10"/>
                     </svg>
                   </div>
                   <div class="satc-feature-text">
-                    <h4>Visual Tool Mapping</h4>
-                    <p>Intuitive interface for tool management</p>
+                    <h4>High Torque Spindle</h4>
+                    <p>2.2kW air-cooled spindle with quiet operation</p>
                   </div>
                 </div>
               </div>
