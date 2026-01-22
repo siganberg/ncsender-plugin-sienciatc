@@ -1,0 +1,13 @@
+{
+  "id": "com.ncsender.sienciatc",
+  "name": "Sienci ATC",
+  "version": "0.1.0",
+  "minAppVersion": "0.3.111",
+  "entry": "index.js",
+  "author": "ncSender",
+  "description": "Pneumatic automatic tool changer for Sienci ATC systems.",
+  "category": "tool-changer",
+  "repository": "https://github.com/siganberg/ncsender-plugin-sienciatc",
+  "priority": 50,
+  "icon": "logo.png"
+}
